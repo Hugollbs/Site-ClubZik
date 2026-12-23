@@ -1,5 +1,13 @@
 # ClubZik
 
+> **In English:** website for the ENSEEIHT music club (room booking, accounts, bands, admin). SvelteKit, TypeScript, PostgreSQL.
+>
+> **Work in progress.** Done: database schema, sign-up and approval, access control, booking overlap constraint and common layout. The feature pages are still to be built. My part: the foundation other developers build their pages on.
+
+| Login (design mockup) | Schedule (design mockup) |
+|:--:|:--:|
+| <img src="design/login-page.png" width="380"> | <img src="design/schedule-page.png" width="380"> |
+
 Site du club de musique de l'ENSEEIHT : planning des salles, comptes, groupes, administration.
 Reproduction de zik.inpt.fr. La liste des fonctionnalités et leurs identifiants (RESA-01, ADM-02…) est dans `FONCTIONNALITES.md`, l'avancement dans `PROGRESS.md`.
 
